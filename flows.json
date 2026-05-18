@@ -1,0 +1,561 @@
+[
+    {
+        "id": "c2a36e602b5da267",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "16ab1de2de61b9bf",
+        "type": "mqtt in",
+        "z": "c2a36e602b5da267",
+        "name": "M1 Temperature",
+        "topic": "factory/machine1/temperature",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "e7d382afd008f4b9",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 220,
+        "y": 80,
+        "wires": [
+            [
+                "469389b4125e367e"
+            ]
+        ]
+    },
+    {
+        "id": "9f114fd4668be05d",
+        "type": "mqtt in",
+        "z": "c2a36e602b5da267",
+        "name": "M1 Vibration",
+        "topic": "factory/machine1/vibration",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "e7d382afd008f4b9",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 210,
+        "y": 140,
+        "wires": [
+            [
+                "3ecd5e2962eee6ba"
+            ]
+        ]
+    },
+    {
+        "id": "ee2743fe3f8d50da",
+        "type": "mqtt in",
+        "z": "c2a36e602b5da267",
+        "name": "M1 RPM",
+        "topic": "factory/machine1/rpm",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "e7d382afd008f4b9",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 200,
+        "y": 200,
+        "wires": [
+            [
+                "6c9bfa2567113f22"
+            ]
+        ]
+    },
+    {
+        "id": "a1d15d603a1e83ab",
+        "type": "mqtt in",
+        "z": "c2a36e602b5da267",
+        "name": "M1 Current",
+        "topic": "factory/machine1/current",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "e7d382afd008f4b9",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 200,
+        "y": 260,
+        "wires": [
+            [
+                "b90e8cda59193839"
+            ]
+        ]
+    },
+    {
+        "id": "ab1b052509df1d7b",
+        "type": "mqtt in",
+        "z": "c2a36e602b5da267",
+        "name": "M1 Voltage",
+        "topic": "factory/machine1/voltage",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "e7d382afd008f4b9",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 200,
+        "y": 320,
+        "wires": [
+            [
+                "65a0461b8ba81493"
+            ]
+        ]
+    },
+    {
+        "id": "039c1c470ddf20e5",
+        "type": "mqtt in",
+        "z": "c2a36e602b5da267",
+        "name": "M2 Temperature",
+        "topic": "factory/machine2/temperature",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "e7d382afd008f4b9",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 220,
+        "y": 400,
+        "wires": [
+            [
+                "c88b517b856ef9cb"
+            ]
+        ]
+    },
+    {
+        "id": "f6104074edeca641",
+        "type": "mqtt in",
+        "z": "c2a36e602b5da267",
+        "name": "M2 Vibration",
+        "topic": "factory/machine2/vibration",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "e7d382afd008f4b9",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 210,
+        "y": 460,
+        "wires": [
+            [
+                "b6e1e757a09ced96"
+            ]
+        ]
+    },
+    {
+        "id": "8de412a4807b8d76",
+        "type": "mqtt in",
+        "z": "c2a36e602b5da267",
+        "name": "M2 RPM",
+        "topic": "factory/machine2/rpm",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "e7d382afd008f4b9",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 780,
+        "y": 380,
+        "wires": [
+            [
+                "60db3b5d179127a8"
+            ]
+        ]
+    },
+    {
+        "id": "1466dbe4e7a5a6d6",
+        "type": "mqtt in",
+        "z": "c2a36e602b5da267",
+        "name": "M2 Current",
+        "topic": "factory/machine2/current",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "e7d382afd008f4b9",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 200,
+        "y": 520,
+        "wires": [
+            [
+                "d8b09f8695221a70"
+            ]
+        ]
+    },
+    {
+        "id": "aca70d627ca29c1d",
+        "type": "mqtt in",
+        "z": "c2a36e602b5da267",
+        "name": "M2 Voltage",
+        "topic": "factory/machine2/voltage",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "e7d382afd008f4b9",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 200,
+        "y": 580,
+        "wires": [
+            [
+                "12f5921b0da14ffc"
+            ]
+        ]
+    },
+    {
+        "id": "2679e87475615808",
+        "type": "debug",
+        "z": "c2a36e602b5da267",
+        "name": "M1 Outpput",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1030,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "3f09a9567a934227",
+        "type": "debug",
+        "z": "c2a36e602b5da267",
+        "name": "M2 Output",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1030,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "469389b4125e367e",
+        "type": "function",
+        "z": "c2a36e602b5da267",
+        "name": "Store M1 Temperature",
+        "func": "flow.set(\"m1_temperature\", msg.payload);\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 480,
+        "y": 80,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b90e8cda59193839",
+        "type": "function",
+        "z": "c2a36e602b5da267",
+        "name": "Store M1 Current",
+        "func": "flow.set(\"m1_current\", msg.payload);\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "65a0461b8ba81493",
+        "type": "function",
+        "z": "c2a36e602b5da267",
+        "name": "Calculate M1 Power and Energy",
+        "func": "flow.set(\"m1_voltage\", msg.payload);\n\nlet current = flow.get(\"m1_current\");\nlet voltage = flow.get(\"m1_voltage\");\n\n// ---------------- POWER ----------------\n\nlet power = current * voltage;\n\nlet power_kw = power / 1000;\n\n// ---------------- ENERGY ----------------\n\n// Retrieve previous energy\nlet energy = flow.get(\"m1_energy\") || 0;\n\n// Add energy for 2-second interval\nenergy += power_kw * (2/3600);\n\n// Store updated energy\nflow.set(\"m1_energy\", energy);\n\n// ---------------- OUTPUT ----------------\n\nmsg.payload = {\n    current: current,\n    voltage: voltage,\n    power_watts: power,\n    power_kw: power_kw,\n    energy_kwh: energy\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 510,
+        "y": 320,
+        "wires": [
+            [
+                "fc8a60585c64b4f8"
+            ]
+        ]
+    },
+    {
+        "id": "3ecd5e2962eee6ba",
+        "type": "function",
+        "z": "c2a36e602b5da267",
+        "name": "Store M1 Vibration",
+        "func": "flow.set(\"m1_vibration\", msg.payload);\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6c9bfa2567113f22",
+        "type": "function",
+        "z": "c2a36e602b5da267",
+        "name": "Store M1 RPM",
+        "func": "flow.set(\"m1_rpm\", msg.payload);\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "fc8a60585c64b4f8",
+        "type": "function",
+        "z": "c2a36e602b5da267",
+        "name": "M1 Condition Monitor",
+        "func": "let temperature = flow.get(\"m1_temperature\");\nlet vibration = flow.get(\"m1_vibration\");\nlet rpm = flow.get(\"m1_rpm\");\nlet current = flow.get(\"m1_current\");\nlet voltage = flow.get(\"m1_voltage\");\nlet energy = flow.get(\"m1_energy\");\n\n// ---------------- MACHINE STATUS ----------------\n\nlet status = \"RUNNING\";\nlet alert = \"NORMAL\";\n\n// Fault condition\nif (temperature > 90 && vibration > 5) {\n\n    status = \"FAULT\";\n    alert = \"High Temperature and Vibration\";\n}\n\n// Overload condition\nelse if (current > 8) {\n\n    status = \"OVERLOAD\";\n    alert = \"High Current Load\";\n}\n\n// Idle condition\nelse if (rpm < 100) {\n\n    status = \"IDLE\";\n    alert = \"Machine Idle\";\n}\n\n// ---------------- OUTPUT ----------------\n\nmsg.payload = {\n\n    machine_id: \"M1\",\n\n    temperature: temperature,\n    vibration: vibration,\n    rpm: rpm,\n\n    current: current,\n    voltage: voltage,\n\n    energy_kwh: energy,\n\n    status: status,\n    alert: alert\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 780,
+        "y": 320,
+        "wires": [
+            [
+                "2679e87475615808",
+                "761e6a8657c737cf"
+            ]
+        ]
+    },
+    {
+        "id": "c88b517b856ef9cb",
+        "type": "function",
+        "z": "c2a36e602b5da267",
+        "name": "Store M2 Temperature",
+        "func": "flow.set(\"m2_temperature\", msg.payload);\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 480,
+        "y": 400,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b6e1e757a09ced96",
+        "type": "function",
+        "z": "c2a36e602b5da267",
+        "name": "Store M2 Vibration",
+        "func": "flow.set(\"m2_vibration\", msg.payload);\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 460,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "60db3b5d179127a8",
+        "type": "function",
+        "z": "c2a36e602b5da267",
+        "name": "Store M2 RPM",
+        "func": "flow.set(\"m2_rpm\", msg.payload);\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 780,
+        "y": 460,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d8b09f8695221a70",
+        "type": "function",
+        "z": "c2a36e602b5da267",
+        "name": "Store M2 Current",
+        "func": "flow.set(\"m2_current\", msg.payload);\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 520,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "12f5921b0da14ffc",
+        "type": "function",
+        "z": "c2a36e602b5da267",
+        "name": "Calculate M2 Power and Energy",
+        "func": "flow.set(\"m2_voltage\", msg.payload);\n\nlet current = flow.get(\"m2_current\");\nlet voltage = flow.get(\"m2_voltage\");\n\n// ---------------- POWER ----------------\n\nlet power = current * voltage;\n\nlet power_kw = power / 1000;\n\n// ---------------- ENERGY ----------------\n\nlet energy = flow.get(\"m2_energy\") || 0;\n\nenergy += power_kw * (2/3600);\n\nflow.set(\"m2_energy\", energy);\n\n// ---------------- OUTPUT ----------------\n\nmsg.payload = {\n\n    current: current,\n    voltage: voltage,\n\n    power_watts: power,\n    power_kw: power_kw,\n\n    energy_kwh: energy\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 510,
+        "y": 580,
+        "wires": [
+            [
+                "cbd9cb817d678cc4"
+            ]
+        ]
+    },
+    {
+        "id": "cbd9cb817d678cc4",
+        "type": "function",
+        "z": "c2a36e602b5da267",
+        "name": "M2 Condition Monitor",
+        "func": "let temperature = flow.get(\"m2_temperature\");\nlet vibration = flow.get(\"m2_vibration\");\nlet rpm = flow.get(\"m2_rpm\");\nlet current = flow.get(\"m2_current\");\nlet voltage = flow.get(\"m2_voltage\");\nlet energy = flow.get(\"m2_energy\");\n\n// ---------------- MACHINE STATUS ----------------\n\nlet status = \"RUNNING\";\nlet alert = \"NORMAL\";\n\n// Fault condition\nif (temperature > 90 && vibration > 5) {\n\n    status = \"FAULT\";\n    alert = \"High Temperature and Vibration\";\n}\n\n// Overload condition\nelse if (current > 8) {\n\n    status = \"OVERLOAD\";\n    alert = \"High Current Load\";\n}\n\n// Idle condition\nelse if (rpm < 100) {\n\n    status = \"IDLE\";\n    alert = \"Machine Idle\";\n}\n\n// ---------------- OUTPUT ----------------\n\nmsg.payload = {\n\n    machine_id: \"M2\",\n\n    temperature: temperature,\n    vibration: vibration,\n    rpm: rpm,\n\n    current: current,\n    voltage: voltage,\n\n    energy_kwh: energy,\n\n    status: status,\n    alert: alert\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 780,
+        "y": 580,
+        "wires": [
+            [
+                "3f09a9567a934227",
+                "761e6a8657c737cf"
+            ]
+        ]
+    },
+    {
+        "id": "93bb4f96afa0424c",
+        "type": "mysql",
+        "z": "c2a36e602b5da267",
+        "mydb": "2a6a94271abd6294",
+        "name": "",
+        "x": 1240,
+        "y": 500,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "761e6a8657c737cf",
+        "type": "function",
+        "z": "c2a36e602b5da267",
+        "name": "Prepare SQL Insert",
+        "func": "let data = msg.payload;\n\nmsg.topic = `\nINSERT INTO machine_data\n(\n    machine_id,\n    temperature,\n    vibration,\n    rpm,\n    current,\n    voltage,\n    energy_kwh,\n    status,\n    alert\n)\n\nVALUES\n(\n    '${data.machine_id}',\n    ${data.temperature},\n    ${data.vibration},\n    ${data.rpm},\n    ${data.current},\n    ${data.voltage},\n    ${data.energy_kwh},\n    '${data.status}',\n    '${data.alert}'\n)\n`;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1030,
+        "y": 500,
+        "wires": [
+            [
+                "93bb4f96afa0424c"
+            ]
+        ]
+    },
+    {
+        "id": "e7d382afd008f4b9",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "localhost",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "2a6a94271abd6294",
+        "type": "MySQLdatabase",
+        "name": "iiot_mysql",
+        "host": "127.0.0.1",
+        "port": "3306",
+        "db": "iiot_monitoring",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "c82961863f28db0c",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-node-mysql": "3.0.0"
+        }
+    }
+]
