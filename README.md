@@ -37,9 +37,12 @@ The system simulates industrial machine sensor data and performs live monitoring
 ## System Architecture
 ![Architecture](Architecture.jpg)
 
-## Dashboard Screenshots
-![Dashboard](Dashboard1.png)(Dashboard2.png)
+## Demo Video
+[Watch Demo Video](https://drive.google.com/drive/folders/1txVpjXkoG3wG3Fh3dxJxuzPYk33bPxa4?usp=drive_link)
 
+## Dashboard Screenshots
+![Dashboard](Dashboard1.png)
+![Dashboard](Dashboard2.png)
 ## Future Improvements
 - Real sensor integration
 - Predictive maintenance using AI/ML
